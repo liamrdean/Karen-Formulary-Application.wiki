@@ -1,3 +1,7 @@
+First row is internal name of columns, columns ending with _KA and _EN have a languaged specified, means that column is for Karen or English respectively.
+
+Second row is display name of columns, this is what is seen in the application.
+
 # IMPORTANT
 The top left of the csv *must always be*:
 
