@@ -10,7 +10,10 @@ Other than that you can put anything in any column.
 
 ## Questions and answers
 #### _What is a database?_
-A database is just a organized storage of data, in the context of the Karen Medical Formulary, the database can be found at src/main/assets/NAME.csv and is in the csv (comma seperated values) format, which is a simple format.
+A database is just a organized storage of data, in the context of the Karen Medical Formulary, the database can be found at 
+app/src/main/assets/NAME.csv
+it is in the csv (comma separated values) format, which is a simple format.
+
 
 #### How can I edit .csv files?
 While technically due to the simpicity of csv you can edit it in *any* program that edit text, there are formating issues that can happen with manually editing the csv, so you should use a spreadsheet software.
