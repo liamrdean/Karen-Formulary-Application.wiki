@@ -1,4 +1,4 @@
-__TOC__
+
 
 # Questions and answers
 ## _What is a database?_
