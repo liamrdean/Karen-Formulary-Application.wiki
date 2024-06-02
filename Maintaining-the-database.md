@@ -5,7 +5,8 @@ The top left of the csv *must always be*:
 | - | - | - | - | - |
 | Medication | Dosage | Dosage| Description | Description |
 
-If the top left of the csv does not match, the app *will* break. Other than that you can put anything in any column.
+**If the top left of the csv does not match, the app ***will*** break**. 
+Other than that you can put anything in any column.
 
 ## Questions and answers
 #### _What is a database?_
