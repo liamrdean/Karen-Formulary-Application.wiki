@@ -1,3 +1,17 @@
 # Welcome to the Karen-Formulary-Application wiki!
 
-### [Installation guide](https://github.com/liamrdean/Karen-Formulary-Application/wiki/installation-guide)
+This is where the infomation for the app will live. The information will be seperated into pages by what is useful. 
+
+### [Installation guide](https://github.com/liamrdean/Karen-Formulary-Application/wiki/installation-guide) 
+How to download and use the app
+
+### [Database Information](https://github.com/liamrdean/Karen-Formulary-Application/wiki/maintaining-the-database)
+How to add information to the database
+
+### [Karen Text](https://github.com/liamrdean/Karen-Formulary-Application/wiki/karen-text)
+How Karen text is shown in the app
+
+### [Services](https://github.com/liamrdean/Karen-Formulary-Application/wiki/services)
+The tools needed to make changes to the app
+
+
