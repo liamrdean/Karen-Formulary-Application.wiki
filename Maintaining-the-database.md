@@ -8,7 +8,7 @@ The top left of the csv *must always be*:
 **If the top left of the csv does not match, the app ***will*** break**. 
 Other than that you can put anything in any column.
 
-## Questions and answers
+# Questions and answers
 #### _What is a database?_
 A database is just a organized storage of data, in the context of the Karen Medical Formulary, the database can be found at 
 app/src/main/assets/NAME.csv
