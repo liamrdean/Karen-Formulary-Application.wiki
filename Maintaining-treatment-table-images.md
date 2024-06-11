@@ -1,4 +1,4 @@
-For an overall example see [Meloxicam](#meloxicam)
+For an overall example of this process see [Meloxicam](#meloxicam)
 
 ## Modifying a existing drug image
 1. Locate the image folder associated with the drug and enter it. See [Locating the folder associated with a drug](#locating-the-folder-associated-with-a-drug) for steps on locating the folder associated with the drug.
