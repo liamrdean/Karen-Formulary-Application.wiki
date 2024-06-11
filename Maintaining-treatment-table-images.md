@@ -3,7 +3,7 @@ For an overall example of this process see [Meloxicam](#meloxicam)
 ## Modifying a existing drug image
 1. Locate the image folder associated with the drug and enter it. See [Locating the folder associated with a drug](#locating-the-folder-associated-with-a-drug) for steps on locating the folder associated with the drug.
    - If the folder does not exist, then the images do not exist, if they should, follow the steps in [creating new images for a drug](#creating-new-images-for-a-drug) and stop here.
-2. If you are using the Github website, download the image. See [downloading a file from github](https://github.com/liamrdean/Karen-Formulary-Application/wiki/Managing-files-on-Github.com-with-a-GUI#uploading-a-file) for more information
+2. If you are using the Github website, download the image. See [downloading a file from github](https://github.com/liamrdean/Karen-Formulary-Application/wiki/Managing-files-on-Github.com-with-a-GUI#downloading-a-file-from-github) for more information
 3. Make you modifications to the image locally using a image editor
 4. Upload the image to the same place on Github. See [uploading a file](https://github.com/liamrdean/Karen-Formulary-Application/wiki/Managing-files-on-Github.com-with-a-GUI#uploading-a-file) for information.
 5. The image should now be changed.
