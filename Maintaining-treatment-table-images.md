@@ -21,16 +21,15 @@ For this we using '/' to indicate a folder, for example in "abc/123/xyz", the fi
    2. Any of the following characters \\/:*?\"<>| in IMAGE_FOLDER ***must be individually replaced*** with an underscore '\_'. 
       - This means that "ABC:123<XYZ\>?" would become "ABC\_123\_XYZ\_\_", note how the ">?" becomes two underscores, one per character
    3. Any instance of this exact string "./" needs to be replaced by "\_/". This means that "abc./xyz" would become "abc_/xyz" but "ab.c/xyz" would still be "ab.c/xyz"
-3. Now go to the Drug_Images folder. All drug image folders are located in "[app/src/main/assets/Drug_Images](https://github.com/liamrdean/Karen-Formulary-Application/tree/main/app/src/main/assets/Drug_Images)" relative to the root of this github repository.
+3. Now go to the Drug_Images folder. All drug image folders are located in "[app/src/main/assets/Drug_Images](https://github.com/liamrdean/Karen-Formulary-Application/tree/main/app/src/main/assets/Drug_Images)" relative to the root of this github repository (and your local clone of this repository if you have one).
 4. If .../Drug_Images/IMAGE_FOLDER (with IMAGE_FOLDER being the one created in step 2) does, not exist, create it; ***make sure that it is valid according to step 2***
 5. You now have the drug image folder for the specific drug.
 
-For a simple example see [Meloxicam](#image-creation-for-meloxicam), and for a more complex one that requires path substitution, see (Image folder location example: Chloropheniramine - IV/IM)[#image-folder-location-example-chloropheniramine---ivim]
+For a simple example see [Meloxicam](#image-creation-for-meloxicam), and for a more complex one that requires path substitution see [Chloropheniramine - IV/IM](#image-folder-location-example-chloropheniramine---ivim)
 
 
 2. The folder for a specific drug will be at app/src/main/assets/Drug_Images/"DRUG_NAME" where DRUG_NAME will be replaced by the name of the drug that has been modified to meet the following requirements 
 
-We have provided 2 examples, LINK:MELOXICAM and LINK:CHLOROPHENIRAMINE - IV/IM since one is straight forward and the other requires a bit of work. We suggest reading both of them to understand the differences between locating the image folders for a drug which needs no path modification, and one that does.
 
 
 
