@@ -25,7 +25,7 @@ For this we using '/' to indicate a folder, for example in "abc/123/xyz", the fi
 4. If .../Drug_Images/IMAGE_FOLDER (with IMAGE_FOLDER being the one created in step 2) does, not exist, create it; ***make sure that it is valid according to step 2***
 5. You now have the drug image folder for the specific drug.
 
-For a simple example see [Meloxicam](#image-creation-for-meloxicam), and for a more complex one that requires path substitution, see (Image folder location example: Chloropheniramine - IV/IM)[image-folder-location-examplez:-chloropheniramine---IV-IM]
+For a simple example see [Meloxicam](#image-creation-for-meloxicam), and for a more complex one that requires path substitution, see (Image folder location example: Chloropheniramine - IV/IM)[#image-folder-location-examplez:-chloropheniramine---IV-IM]
 
 
 2. The folder for a specific drug will be at app/src/main/assets/Drug_Images/"DRUG_NAME" where DRUG_NAME will be replaced by the name of the drug that has been modified to meet the following requirements 
