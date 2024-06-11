@@ -10,6 +10,7 @@ To modify any file on github, you must be logged in with an account that has wri
    - For the purpose of having an example, lets use [this image](https://github.com/liamrdean/Karen-Formulary-Application/blob/main/app/src/main/assets/Drug_Images/ADRENALINE/1.png) found at app/src/main/assets/Drug_Images/ADRENALINE/1.png
 
 3. Click on the download symbol at the top right of the file preview like so:
+
 ![Screenshot from 2024-06-11 13-52-14](https://github.com/liamrdean/Karen-Formulary-Application/assets/102832394/10b14f7f-4e29-4920-885f-b0e0609996d2)
 
 4. The file is now in your downloads folder.
@@ -21,6 +22,7 @@ To modify any file on github, you must be logged in with an account that has wri
    - For an example, we are going to be adding hello.txt which just contains `Hello!` to app/src/main/assets/Drug_Images/ALBENDAZOLE
 
 3. Click 'Add file' at the top right of the page (under the banner) and do like the following video does (the video also displays how to remove files if you don't want them)
+
 [final_gui_add_and_delete_github.webm](https://github.com/liamrdean/Karen-Formulary-Application/assets/102832394/213178d5-cef7-463c-bfef-36c609644e77)
 
 
