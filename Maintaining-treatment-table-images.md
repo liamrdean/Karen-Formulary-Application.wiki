@@ -11,7 +11,7 @@ For an overall example see [Meloxicam](#meloxicam)
 6. Move the images into the image folder associated with the drug.
 
 ## Locating the folder associated with a drug
-For this we using '/' to indicate a folder, for example in "abc/123/xyz", the file or folder "xyz" is in the folder "123" which is in the folder "abc".
+For this we using '/' to indicate a folder, for example in "abc/123/xyz", the file (or folder) "xyz" is in the folder "123" which is in the folder "abc".
 
 1. Go to the root of this repository (the folder that you start in in this repository),similarly if you have cloned the repository to a local folder, the folder that was created by the git clone command is the root of your local version of this repository.
 
