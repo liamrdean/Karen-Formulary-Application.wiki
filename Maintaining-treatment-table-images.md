@@ -17,10 +17,10 @@ For this we using '/' to indicate a folder, for example in "abc/123/xyz", the fi
 
 2. The image folder for a specific drug will be named "IMAGE_FOLDER" where IMAGE_FOLDER is determined by the following steps:
    NOTE: (This substitution is internal, meaning it only applies to the resources for the app, the drug can be named normally in the database and the app will resolve this with no problems)
-   1. IMAGE_FOLDER must be completely capitalized, this means "aBcdeF0123" would become "ABCDEF0123"
+   1. IMAGE_FOLDER must be the completely capitalized version of the name of the drug, this means "Meloxicam" would become "MELOXICAM"
    2. Any of the following characters \\/:*?\"<>| in IMAGE_FOLDER ***must be individually replaced*** with an underscore '\_'. 
       - This means that "ABC:123<XYZ\>?" would become "ABC\_123\_XYZ\_\_", note how the ">?" becomes two underscores, one per character
-   3. Any instance of this exact string "./" needs to be replaced by "\_/". This means that "abc./xyz" would become "abc_/xyz" but "ab.c/xyz" would still be "ab.c/xyz"
+   3. Any instance of this exact string "./" needs to be replaced by "\_/". This means that "ABC./XYZ" would become "ABC_/XYZ" but "AB.C/XYZ" would still be "AB.C/XYZ"
 3. Now go to the Drug_Images folder. All drug image folders are located in "[app/src/main/assets/Drug_Images](https://github.com/liamrdean/Karen-Formulary-Application/tree/main/app/src/main/assets/Drug_Images)" relative to the root of this github repository (and your local clone of this repository if you have one).
 4. If app/src/main/assets/Drug_Images/IMAGE_FOLDER (with IMAGE_FOLDER being the one created in step 2) does not exist, create it; ***make sure that it is valid according to step 2***
 5. You now have the drug image folder for the specific drug.
