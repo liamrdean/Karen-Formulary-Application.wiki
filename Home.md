@@ -2,6 +2,9 @@
 
 This is where the infomation for the app will live. The information will be seperated into pages by what is useful. 
 
+### [Github basic file management](https://github.com/liamrdean/Karen-Formulary-Application/wiki/Managing-files-on-Github.com-with-a-GUI)
+Goes over how you will most likely add and remove images
+
 ### [Installation guide](https://github.com/liamrdean/Karen-Formulary-Application/wiki/installation-guide) 
 How to download and use the app
 
