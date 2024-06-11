@@ -18,6 +18,8 @@ For an overall example of this process see [Meloxicam](#meloxicam)
 6. Move the images into the image folder associated with the drug.
 7. Done, the image(s) you added should be in the folder you gave them.
 
+For an overall example of this process see [Meloxicam](#image-creation-for-meloxicam)
+
 ## Locating the folder associated with a drug
 For this we using '/' to indicate a folder, for example in "abc/123/xyz", the file (or folder) "xyz" is in the folder "123" which is in the folder "abc".
 
@@ -50,7 +52,7 @@ For a simple example see [Meloxicam](#image-creation-for-meloxicam), and for a m
 - 
 
 
-## Overall example: Meloxicam
+## Meloxicam
 ### Image creation for Meloxicam
 
 ### Locating the image folder for Meloxicam
