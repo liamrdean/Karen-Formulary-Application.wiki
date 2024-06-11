@@ -27,16 +27,16 @@ You could simply search the drugs name in your file manager of choice, but that 
 
 1. Go to the root of this repository (the folder that you start in in this repository),similarly if you have cloned the repository to a local folder, the folder that was created by the git clone command is the root of your local version of this repository.
 
-2. The image folder for a specific drug will be named "IMAGE_FOLDER" where IMAGE_FOLDER is determined by the following steps:
+2. The image folder for a specific drug will be named `IMAGE_FOLDER` where `IMAGE_FOLDER` is determined by the following steps:
    NOTE: (This substitution is internal, meaning it only applies to the resources for the app, the drug can be named normally in the database and the app will resolve this with no problems)
-   1. IMAGE_FOLDER must be the completely capitalized version of the name of the drug, this means "Meloxicam" would become "MELOXICAM"
-   2. Any of the following characters \\/:*?\"<>| in IMAGE_FOLDER ***must be individually replaced*** with an underscore '\_'. 
+   1. `IMAGE_FOLDER` must be the completely capitalized version of the name of the drug, this means "Meloxicam" would become "MELOXICAM"
+   2. Any of the following characters \\/:*?\"<>| in `IMAGE_FOLDER` ***must be individually replaced*** with an underscore '\_'. 
       - This means that "ABC:123<XYZ\>?" would become "ABC\_123\_XYZ\_\_", note how the ">?" becomes two underscores, one per character
    3. Any instance of this exact string "./" needs to be replaced by "\_/". This means that "ABC./XYZ" would become "ABC_/XYZ" but "AB.C/XYZ" would still be "AB.C/XYZ"
 
 3. Now go to the Drug_Images folder. All drug image folders are located in "[app/src/main/assets/Drug_Images](https://github.com/liamrdean/Karen-Formulary-Application/tree/main/app/src/main/assets/Drug_Images)" relative to the root of this github repository (and your local clone of this repository if you have one).
 
-4. If app/src/main/assets/Drug_Images/IMAGE_FOLDER (with IMAGE_FOLDER being the one created in step 2) does not exist, create it; ***make sure that it is valid according to step 2***
+4. If `app/src/main/assets/Drug_Images/IMAGE_FOLDER` (with `IMAGE_FOLDER` being the one created in step 2) does not exist, create it; ***make sure that it is valid according to step 2***
 
 5. You now have the drug image folder for the specific drug.
 
@@ -73,14 +73,18 @@ B.png:
 
 A.png should occur first followed by B.png, so we renamed A.png to 1.png and B.png to 2.png
 
-
-
-
-
+We are now at step 5 and need to locate the image folder for Meloxicam
 
 ### Locating the image folder for Meloxicam
-### Adding the images into the Meloxicam folder
+We have the drug Meloxicam, so  and move on to the sub-steps of 2, we start with `IMAGE_FOLDER = "Meloxicam"`
+i. `IMAGE_FOLDER = "MELOXICAM"`
+ii. No occurences of \\/:*?\"<>| so we do nothing
+iii. No occurence of "./" so we do nothing
 
+Step 2 is over, resulting with `IMAGE_FOLDER = "MELOXICAM"`, this means the image folder for Meloxicam is at `app/src/main/assets/Drug_Images/MELOXICAM`
+
+### Adding the images into the Meloxicam folder
+Navigate into `app/src/main/assets/Drug_Images/MELOXICAM` and follow the [file upload guide](https://github.com/liamrdean/Karen-Formulary-Application/wiki/Managing-files-on-Github.com-with-a-GUI#uploading-a-file) to upload 1.png and 2.png
 
 
 
