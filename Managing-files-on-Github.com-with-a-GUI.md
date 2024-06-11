@@ -5,7 +5,7 @@ This is only a brief guide to the basics, we will not cover using git in a termi
 To modify any file on github, you must be logged in with an account that has write access to the repository, in this case it would be the same email that is associated with the app on the Google Playstore
 
 # Downloading a file from github
-If you want to modify a text file, you can do so on github, just follow the steps up to step 3, then instead click the pencil shaped edit icon
+If you want to modify a text file, you can do so on github, just follow these steps up to step 3, then instead click the pencil shaped edit icon
 1. Ensure that you are logged in like stated in [Requirements](#requirements)
 2. Locate the file you want to download in this github repository. 
    - For the purpose of having an example, lets use [this image](https://github.com/liamrdean/Karen-Formulary-Application/blob/main/app/src/main/assets/Drug_Images/ADRENALINE/1.png) found at app/src/main/assets/Drug_Images/ADRENALINE/1.png
