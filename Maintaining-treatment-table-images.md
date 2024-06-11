@@ -40,16 +40,16 @@ You could simply search the drugs name in your file manager of choice, but that 
 
 5. You now have the drug image folder for the specific drug.
 
-For a simple example see [Meloxicam](#image-creation-for-meloxicam), and for a more complex one that requires path substitution see [Chloropheniramine - IV/IM](#image-folder-location-example-chloropheniramine---ivim)
+For a simple example see [Meloxicam](#image-creation-for-meloxicam), and for a more complex one that requires path substitution see [Chloropheniramine - IV/IM](#chloropheniramine---ivim)
 
 
 
 # Examples
 
 
-### Image creation example: Adrenaline
-### Image folder location example: CHLOROPHENIRAMINE - IV/IM
-- 
+## Chloropheniramine - IV/IM
+This is an example of creating 
+
 
 
 ## Meloxicam
