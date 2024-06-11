@@ -11,6 +11,9 @@ How to download and use the app
 ### [Database Information](https://github.com/liamrdean/Karen-Formulary-Application/wiki/maintaining-the-database)
 How to add information to the database
 
+### [Treatment Table information](https://github.com/liamrdean/Karen-Formulary-Application/wiki/Maintaining-treatment-table-images)
+How to find, add, and modify the images associated with a specific drug
+
 ### [Karen Text](https://github.com/liamrdean/Karen-Formulary-Application/wiki/karen-text)
 How Karen text is shown in the app
 
