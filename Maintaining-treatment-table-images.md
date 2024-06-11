@@ -38,7 +38,10 @@ For a simple example see [Meloxicam](#image-creation-for-meloxicam), and for a m
 
 ## Overall example: Meloxicam
 ### Image creation for Meloxicam
+
 ### Locating the image folder for Meloxicam
+### Adding the images into the Meloxicam folder
+
 
 
 
