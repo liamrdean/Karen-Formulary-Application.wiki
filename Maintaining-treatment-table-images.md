@@ -51,7 +51,13 @@ For a simple example see [Meloxicam](#image-creation-for-meloxicam), and for a m
 This is an example of locating the image folder for a drug which requires substitution.
 
 1. Move to the root of the repository
-2. 'IMAGE_FOLDER = "Chloropheniramine - IV/IM"
+2. `IMAGE_FOLDER = "Chloropheniramine - IV/IM"`
+   1. `IMAGE_FOLDER = "CHLOROPHENIRAMINE - IV/IM"`
+   2. `IMAGE_FOLDER = "CHLOROPHENIRAMINE - IV_IM"`
+   3. No occurence of `./` so there is no change
+4. "app/src/main/assets/Drug_Images/`IMAGE_FOLDER`" is "app/src/main/assets/Drug_Images/CHLOROPHENIRAMINE - IV_IM"
+
+Now we know that the image folder associated with Chloropheniramine - IV/IM is at `app/src/main/assets/Drug_Images/CHLOROPHENIRAMINE - IV_IM`
 
 
 ## Meloxicam
@@ -80,11 +86,14 @@ We have the drug Meloxicam, so  and move on to the sub-steps of 2, we start with
 
 i. `IMAGE_FOLDER = "MELOXICAM"`
 
-ii. No occurences of \\/:*?\"<>| so we do nothing
+ii. No occurences of `\\/:*?\"<>|` so there is no change
 
-iii. No occurence of "./" so we do nothing
+iii. No occurence of `./` so there is no change
 
-Step 2 is over, resulting with `IMAGE_FOLDER = "MELOXICAM"`, this means the image folder for Meloxicam is at `app/src/main/assets/Drug_Images/MELOXICAM`
+Step 2 is over, resulting with `IMAGE_FOLDER = "MELOXICAM"`, this means "app/src/main/assets/Drug_Images/`IMAGE_FOLDER`" is "app/src/main/assets/Drug_Images/MELOXICAM"
+
+We now know the image folder for Meloxicam is at `app/src/main/assets/Drug_Images/MELOXICAM`
+
 
 ### Adding the images into the Meloxicam folder
 Navigate into `app/src/main/assets/Drug_Images/MELOXICAM` and follow the [file upload guide](https://github.com/liamrdean/Karen-Formulary-Application/wiki/Managing-files-on-Github.com-with-a-GUI#uploading-a-file) to upload 1.png and 2.png
