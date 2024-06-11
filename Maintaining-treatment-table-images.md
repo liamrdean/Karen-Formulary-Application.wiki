@@ -3,7 +3,10 @@ For an overall example see [Meloxicam](#meloxicam)
 ## Modifying a existing drug image
 1. Locate the image folder associated with the drug and enter it. See [Locating the folder associated with a drug](#locating-the-folder-associated-with-a-drug) for steps on locating the folder associated with the drug.
    - If the folder does not exist, then the images do not exist, if they should, folow the steps in [creating new images for a drug](#creating-new-images-for-a-drug) and stop here.
-2. If you are using the Github website, click the ... at the top right of the folder contents display
+2. If you are using the Github website, download the image. See [downloading a file from github](https://github.com/liamrdean/Karen-Formulary-Application/wiki/Managing-files-on-Github.com-with-a-GUI) for more information
+3. Make you modifications to the image locally using a image editor
+4. Upload the image to the same place on Github. See [uploading a file](https://github.com/liamrdean/Karen-Formulary-Application/wiki/Managing-files-on-Github.com-with-a-GUI)
+5. The image should now be changed.
 
 ## Creating new images for a drug
 1. Take screenshot(s) of the pdf
@@ -13,7 +16,7 @@ For an overall example see [Meloxicam](#meloxicam)
    - For example with 1.png, 3.png and 2.png, the app will display 1.png 2.png and 3.png in that order.
 5. Locate the image folder associated with the drug. See [Locating the folder associated with a drug](#locating-the-folder-associated-with-a-drug) for steps on locating the folder associated with the drug.
 6. Move the images into the image folder associated with the drug.
-7. Done, the image(s) you added should
+7. Done, the image(s) you added should be in the folder you gave them.
 
 ## Locating the folder associated with a drug
 For this we using '/' to indicate a folder, for example in "abc/123/xyz", the file (or folder) "xyz" is in the folder "123" which is in the folder "abc".
