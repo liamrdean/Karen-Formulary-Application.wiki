@@ -50,10 +50,33 @@ For a simple example see [Meloxicam](#image-creation-for-meloxicam), and for a m
 ## Chloropheniramine - IV/IM
 This is an example of locating the image folder for a drug which requires substitution.
 
+1. Move to the root of the repository
+2. 'IMAGE_FOLDER = "Chloropheniramine - IV/IM"
 
 
 ## Meloxicam
 ### Image creation for Meloxicam
+
+Meloxicam is split on pages 90 and 91 in the pdf like so:
+
+![meloxicam_full](https://github.com/liamrdean/Karen-Formulary-Application/assets/102832394/a507a9a3-86ff-4101-ad20-9274def8fb88)
+
+From this we created 2 screenshots, A.jpeg and B.jpeg. We then skip ahead to step 3, where we now have cropped images named A.png and B.png.
+
+A.png:
+
+![A](https://github.com/liamrdean/Karen-Formulary-Application/assets/102832394/67d92723-4ae1-4fe8-a8cd-c2b23ad61cd9)
+
+B.png:
+
+![B](https://github.com/liamrdean/Karen-Formulary-Application/assets/102832394/81deda91-2e59-4d2d-b5cc-aad4d9a16b24)
+
+A.png should occur first followed by B.png, so we renamed A.png to 1.png and B.png to 2.png
+
+
+
+
+
 
 ### Locating the image folder for Meloxicam
 ### Adding the images into the Meloxicam folder
