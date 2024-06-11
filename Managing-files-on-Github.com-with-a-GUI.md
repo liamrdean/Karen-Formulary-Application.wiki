@@ -33,3 +33,12 @@ If you want to modify a text file, you can do so on github, just follow these st
 
 # Add & delete files video
 [final_gui_add_and_delete_github.webm](https://github.com/liamrdean/Karen-Formulary-Application/assets/102832394/213178d5-cef7-463c-bfef-36c609644e77)
+
+# Changing the folder a file is in
+1. Locate the file whose location you wish to change
+2. Open the file in github and click the edit button
+3. Click the filename part of the path to start entering text
+4. Now you can edit the path like anyother text, a '/' indicates that there should be a new folder.
+
+### Example
+[Screencast from 2024-06-11 14-46-16.webm](https://github.com/liamrdean/Karen-Formulary-Application/assets/102832394/b664f21c-965a-4f25-a745-5e1c9e437180)
