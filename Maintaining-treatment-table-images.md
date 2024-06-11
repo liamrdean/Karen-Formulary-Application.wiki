@@ -77,9 +77,10 @@ We are now at step 5 and need to locate the image folder for Meloxicam
 
 ### Locating the image folder for Meloxicam
 We have the drug Meloxicam, so  and move on to the sub-steps of 2, we start with `IMAGE_FOLDER = "Meloxicam"`
-i. `IMAGE_FOLDER = "MELOXICAM"`
-ii. No occurences of \\/:*?\"<>| so we do nothing
-iii. No occurence of "./" so we do nothing
+
+   i. `IMAGE_FOLDER = "MELOXICAM"`
+   ii. No occurences of \\/:*?\"<>| so we do nothing
+   iii. No occurence of "./" so we do nothing
 
 Step 2 is over, resulting with `IMAGE_FOLDER = "MELOXICAM"`, this means the image folder for Meloxicam is at `app/src/main/assets/Drug_Images/MELOXICAM`
 
